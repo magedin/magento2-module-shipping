@@ -15,7 +15,6 @@
     <module name="MagedIn_Shipping">
         <sequence>
             <module name="Magento_Shipping"/>
-            <module name="MagedIn_LicenseManager"/>
         </sequence>
     </module>
 </config>
