@@ -16,9 +16,7 @@
         <section id="carriers">
             <group id="magedin" translate="label comment" type="text" sortOrder="0" showInDefault="1" showInWebsite="1"
                    showInStore="1">
-                <label>
-                    <![CDATA[<span style="font-weight:100;">Delivery Methods by</span> <strong>MagedIn Technology</strong>]]>
-                </label>
+                <label>Delivery Methods by MagedIn Technology</label>
                 <fieldset_css>complex magedin-shipping-header-section</fieldset_css>
                 <comment>All the MagedIn Technology shipping methods.</comment>
             </group>
