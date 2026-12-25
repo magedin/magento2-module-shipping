@@ -10,7 +10,8 @@ It is installed together with a MagedIn shipping method. Alone, it changes nothi
 ## Features
 
 - "Delivery Methods by MagedIn Technology" group in the store configuration, with the MagedIn logo.
-- The group is hidden while no MagedIn shipping method is enabled.
+- The group is hidden while no MagedIn shipping method is installed. A method whose **Enabled** setting is "No" still
+  appears, so that it can be set up.
 - Texts in English and Brazilian Portuguese.
 
 ## Requirements
@@ -91,7 +92,7 @@ vendor/bin/phpunit -c dev/tests/unit/phpunit.xml.dist app/code/MagedIn/Shipping/
 
 ## Troubleshooting
 
-- **The group does not appear:** no MagedIn shipping method is enabled. Check `bin/magento module:status`.
+- **The group does not appear:** no module of a MagedIn shipping method is enabled. Check `bin/magento module:status`.
 - **The logo does not appear:** deploy the static files of the admin again and clean the cache.
 
 ## Support
@@ -100,4 +101,4 @@ support@magedin.com
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md).
+See [CHANGELOG.md](https://github.com/magedin/magento2-module-shipping/blob/master/CHANGELOG.md).
